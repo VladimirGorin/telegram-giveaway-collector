@@ -1,5 +1,8 @@
 # Telegram Giveaway Collector
 
+> This project was made for youtube video. Please support it with your like and sub. Thanks!
+> https://youtbe.com -- ЗАМЕНИТЬ НА РЕАЛЬНУЮ ССЫЛКУ
+
 ## Requirements
 
 - Python 3.11+ (recommended)
